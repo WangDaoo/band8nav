@@ -1,0 +1,64 @@
+/* Maneuver labels — sent to the band, upper case to read at a glance */
+"m.straight" = "STRAIGHT";
+"m.left" = "TURN LEFT";
+"m.right" = "TURN RIGHT";
+"m.slightLeft" = "SLIGHT LEFT";
+"m.slightRight" = "SLIGHT RIGHT";
+"m.sharpLeft" = "SHARP LEFT";
+"m.sharpRight" = "SHARP RIGHT";
+"m.uturn" = "U-TURN";
+"m.keepLeft" = "KEEP LEFT";
+"m.keepRight" = "KEEP RIGHT";
+"m.merge" = "MERGE";
+"m.roundabout" = "ROUNDABOUT";
+"m.finish" = "ARRIVED";
+
+"vehicle.title" = "Vehicle";
+"vehicle.motorcycle" = "Moto";
+"vehicle.auto" = "Car";
+"vehicle.bicycle" = "Bike";
+"vehicle.pedestrian" = "Walk";
+
+"error.http" = "Routing server error (%ld) %@";
+"error.noRoute" = "No route found.";
+"error.noLocation" = "No GPS fix yet. Turn on location and try again.";
+
+"fmt.minutes" = "%ld min";
+"fmt.hours" = "%ld h %ld min";
+
+"notif.eta" = "%@ left · arrive %@";
+"notif.reroute" = "Rerouting…";
+
+"map.pickedPoint" = "Dropped pin";
+"search.placeholder" = "Search for a place";
+"hint.pick" = "Search for a place, or long-press the map to pick a destination.";
+"location.denied" = "Band8 Nav needs location access to navigate.";
+"location.openSettings" = "Open Settings";
+"route.loading" = "Finding a route…";
+"nav.waitingGps" = "Waiting for GPS…";
+"nav.remaining" = "%@ left · %@ · arrive %@";
+
+"action.cancel" = "Cancel";
+"action.start" = "Start";
+"action.stop" = "Stop";
+"action.done" = "Done";
+"action.sim" = "Simulate";
+"action.simStop" = "Stop simulation";
+
+"settings.title" = "Settings";
+"setup.title" = "Connect to Mi Band 8";
+"setup.body" = "1. Open Mi Fitness › Profile › Xiaomi Smart Band 8 › App notifications: turn app notifications on, then enable Band8 Nav (or “Other apps” if the app is not listed).\n2. In iPhone Settings › Notifications › Band8 Nav: allow notifications.\n3. Keep the app running while navigating (don't swipe it away).\nBefore every turn the band vibrates and shows the direction and distance.";
+"setup.test" = "Send a test notification to the band";
+"setup.testSent" = "Sent. If the band does not vibrate, check steps 1–2.";
+"test.street" = "Main Street";
+
+"settings.thresholds" = "Alert before a turn";
+"settings.thresholdsFooter" = "The band vibrates at each of these distances before a turn. More distances means more vibrations.";
+"settings.newStep" = "Alert as soon as a new instruction starts";
+"settings.content" = "Notification content";
+"settings.arrows" = "Show arrows (→ ← ↑)";
+"settings.eta" = "Show remaining distance and arrival time";
+"settings.sound" = "Play a sound on the phone";
+
+"about.title" = "About";
+"about.body" = "Band8 Nav — open source (AGPL-3.0). Routing by Valhalla (public FOSSGIS server), map data © OpenStreetMap contributors. Place search by Apple Maps and Photon (komoot).";

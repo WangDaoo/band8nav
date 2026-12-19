@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_name">Directions for the band</string>
+    <string name="channel_desc">Short turn notifications that Mi Fitness forwards to the Xiaomi Smart Band 8</string>
+
+    <string name="intro">Band8 Nav reads Google Maps turn-by-turn directions and posts them as short notifications (arrow, distance, street) that Mi Fitness forwards to the Xiaomi Smart Band 8. The band vibrates for each new turn and when you get close to it.</string>
+
+    <string name="sec_permissions">1. Permissions</string>
+    <string name="perm_listener">Notification access (to see Google Maps directions)</string>
+    <string name="perm_post">Show notifications</string>
+    <string name="perm_battery">Unrestricted battery</string>
+    <string name="grant">Grant</string>
+    <string name="ok">✓ On</string>
+    <string name="missing">✗ Off</string>
+    <string name="restricted_hint">Android 13+ blocks notification access for apps installed from a file: open App info → ⋮ → Allow restricted settings, then grant it again.</string>
+    <string name="app_info">App info</string>
+
+    <string name="sec_band">2. Mi Fitness</string>
+    <string name="band_steps">In Mi Fitness: Device → App notifications → turn notifications on and enable <b>Band8 Nav</b>. If there is a \"Only when screen is off\" option, turn it off to get directions while Maps is open. Gadgetbridge works too: allow Band8 Nav in its notification list.</string>
+    <string name="open_companion">Open Mi Fitness / Gadgetbridge</string>
+    <string name="no_companion">Mi Fitness or Gadgetbridge is not installed</string>
+
+    <string name="sec_settings">3. Options</string>
+    <string name="enabled">Send directions to the band</string>
+    <string name="new_step">Alert on every new turn</string>
+    <string name="thresholds">Also alert when the turn is:</string>
+    <string name="arrows">Add arrow symbols (← → ↑)</string>
+    <string name="eta">Add the remaining time/distance line</string>
+
+    <string name="sec_test">4. Test</string>
+    <string name="test">Send a test to the band</string>
+    <string name="test_sent">Sent 3 test notifications, 5 seconds apart</string>
+    <string name="test_street_1">High Street</string>
+    <string name="test_street_2">Market Square roundabout</string>
+    <string name="usage">Open Google Maps, pick a destination and tap <b>Start</b>. The Maps navigation notification must be in the status bar.</string>
+
+    <string name="sec_debug">Last direction read</string>
+    <string name="last_seen_none">None yet. Start navigating in Google Maps.</string>
+    <string name="unknown_icon">Unrecognised arrow (include it in bug reports):\n%1$s</string>
+
+    <string name="m_continue">STRAIGHT</string>
+    <string name="m_left">TURN LEFT</string>
+    <string name="m_right">TURN RIGHT</string>
+    <string name="m_slight_left">SLIGHT LEFT</string>
+    <string name="m_slight_right">SLIGHT RIGHT</string>
+    <string name="m_sharp_left">SHARP LEFT</string>
+    <string name="m_sharp_right">SHARP RIGHT</string>
+    <string name="m_uturn">U-TURN</string>
+    <string name="m_keep_left">KEEP LEFT</string>
+    <string name="m_keep_right">KEEP RIGHT</string>
+    <string name="m_merge">MERGE</string>
+    <string name="m_roundabout_left">ROUNDABOUT, LEFT</string>
+    <string name="m_roundabout_right">ROUNDABOUT, RIGHT</string>
+    <string name="m_roundabout_straight">ROUNDABOUT, STRAIGHT</string>
+    <string name="m_roundabout_uturn">ROUNDABOUT, U-TURN</string>
+    <string name="m_finish">ARRIVE</string>
+</resources>

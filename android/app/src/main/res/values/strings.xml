@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="vi">
+    <string name="app_name" translatable="false">Band8 Nav</string>
+    <string name="channel_name">Chỉ đường cho vòng tay</string>
+    <string name="channel_desc">Thông báo rẽ ngắn để Mi Fitness gửi lên Xiaomi Smart Band 8</string>
+
+    <string name="intro">Band8 Nav đọc chỉ dẫn rẽ của Google Maps và gửi thành thông báo ngắn (mũi tên, khoảng cách, tên đường) để Mi Fitness đẩy lên Xiaomi Smart Band 8. Vòng tay rung khi có chỗ rẽ mới và khi tới gần chỗ rẽ.</string>
+
+    <string name="sec_permissions">1. Quyền</string>
+    <string name="perm_listener">Đọc thông báo (để thấy chỉ dẫn của Google Maps)</string>
+    <string name="perm_post">Hiện thông báo</string>
+    <string name="perm_battery">Không giới hạn pin</string>
+    <string name="grant">Cấp quyền</string>
+    <string name="ok">✓ Đã bật</string>
+    <string name="missing">✗ Chưa bật</string>
+    <string name="restricted_hint">Android 13+ chặn quyền đọc thông báo với app cài từ file: mở Thông tin ứng dụng → ⋮ → Cho phép cài đặt bị hạn chế, rồi cấp lại.</string>
+    <string name="app_info">Thông tin ứng dụng</string>
+
+    <string name="sec_band">2. Mi Fitness</string>
+    <string name="band_steps">Trong Mi Fitness: Thiết bị → Thông báo ứng dụng → bật thông báo và bật <b>Band8 Nav</b>. Nếu có tuỳ chọn \"Chỉ khi màn hình tắt\", hãy tắt nó để nhận chỉ dẫn cả khi đang mở Maps. Dùng Gadgetbridge cũng được: bật Band8 Nav trong danh sách thông báo.</string>
+    <string name="open_companion">Mở Mi Fitness / Gadgetbridge</string>
+    <string name="no_companion">Không tìm thấy Mi Fitness hay Gadgetbridge trên máy</string>
+
+    <string name="sec_settings">3. Tuỳ chỉnh</string>
+    <string name="enabled">Gửi chỉ dẫn lên vòng tay</string>
+    <string name="new_step">Báo khi có chỗ rẽ mới</string>
+    <string name="thresholds">Báo thêm khi còn cách chỗ rẽ:</string>
+    <string name="arrows">Thêm ký hiệu mũi tên (← → ↑)</string>
+    <string name="eta">Thêm dòng thời gian/quãng đường còn lại</string>
+
+    <string name="sec_test">4. Thử</string>
+    <string name="test">Gửi thử lên vòng tay</string>
+    <string name="test_sent">Đã gửi 3 thông báo thử, cách nhau 5 giây</string>
+    <string name="test_street_1">Nguyễn Trãi</string>
+    <string name="test_street_2">Vòng xuyến Ngã Tư Sở</string>
+    <string name="usage">Mở Google Maps, chọn nơi đến và bấm <b>Bắt đầu</b>. Thông báo chỉ đường của Maps phải hiện ở thanh thông báo.</string>
+
+    <string name="sec_debug">Chỉ dẫn đọc được gần nhất</string>
+    <string name="last_seen_none">Chưa có. Hãy bắt đầu chỉ đường trong Google Maps.</string>
+    <string name="unknown_icon">Mũi tên chưa nhận ra (gửi kèm khi báo lỗi):\n%1$s</string>
+
+    <string name="m_continue">ĐI THẲNG</string>
+    <string name="m_left">RẼ TRÁI</string>
+    <string name="m_right">RẼ PHẢI</string>
+    <string name="m_slight_left">CHẾCH TRÁI</string>
+    <string name="m_slight_right">CHẾCH PHẢI</string>
+    <string name="m_sharp_left">RẼ GẮT TRÁI</string>
+    <string name="m_sharp_right">RẼ GẮT PHẢI</string>
+    <string name="m_uturn">QUAY ĐẦU</string>
+    <string name="m_keep_left">GIỮ TRÁI</string>
+    <string name="m_keep_right">GIỮ PHẢI</string>
+    <string name="m_merge">NHẬP LÀN</string>
+    <string name="m_roundabout_left">VÒNG XUYẾN, RẼ TRÁI</string>
+    <string name="m_roundabout_right">VÒNG XUYẾN, RẼ PHẢI</string>
+    <string name="m_roundabout_straight">VÒNG XUYẾN, ĐI THẲNG</string>
+    <string name="m_roundabout_uturn">VÒNG XUYẾN, QUAY ĐẦU</string>
+    <string name="m_finish">ĐẾN NƠI</string>
+</resources>

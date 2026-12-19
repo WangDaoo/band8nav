@@ -1,0 +1,170 @@
+{
+ "trip": {
+  "legs": [
+   {
+    "shape": "ohnbg@oyx{hEARYbDa@E_Ik@i@E_BIaBMgCGeEKoJYoQY_BE}@Aqn@cAmCE{AlA{Br@wCfAsB~@eCtA{@r@_A|@o@`@c@T_LhGyI|Dg@TwFzA}An@gKxFsAz@kA|@[j@gBjEiBnAQ~BiB~X_Cf^E`A?|@n@nA[`GDnFb@dDx@xDj@jE_Eb@mCB}LDsA?kCCAFOlDGjAAl@m@hTp@|GzAvEzCrFjAnBd]ll@nPbZd@x@fBlD~AvDLXtG~NJTpB~Er@jBXt@nLfZxRtd@~@zBTf@hC|FpRbc@LV`ElIbB|Dfi@tqAzA`DvCpH~DvJ`DpH~BhFhPp\\jArBnAxEfAdEdBlEbDbHcAvC_B`CmS~RyBxB_QrPaE|DkP`PkChCqIhIcJ|ImArCsLnLmLhLaG~FyCxCmGfGm@nFq@rFEZaA~Ha@lDe@nD_@`Da@hDw@jHaDbZ{@bIiEv`@}@jIIp@Q~AQnAg@~Ei@|EGf@mNhoA_@bD[nC}Fdh@EXe@fEy@`FEXERkBdQuB|QS|AcBzNoAjMQ`BkAvMsBtSK~@s@vH{Gc@m@EiaAsLqJcAwH_AcTkCw@KiEo@_AdJ?DmFzi@CVeC`FsATs@dAStBEtAcCni@OpCKnC_Cfn@@bALxDzArBsDSyFnAeD|@wCt@qGfBoIvBgFnA_AXkIfBwDz@gGlAuKxB`@{Db@mEx@cIjAeL\\cDmAM_B[mBeA{AiBaDyGi@iAk@kAdCsAy@eBwGaNpCcBv@cJtAw@",
+    "maneuvers": [
+     {
+      "type": 1,
+      "instruction": "Lái về phía tây.",
+      "length": 0.01,
+      "time": 3.6,
+      "begin_shape_index": 0,
+      "end_shape_index": 2
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải vào Phố Đinh Tiên Hoàng.",
+      "street_names": [
+       "Phố Đinh Tiên Hoàng"
+      ],
+      "length": 0.207,
+      "time": 35.945,
+      "begin_shape_index": 2,
+      "end_shape_index": 15
+     },
+     {
+      "type": 16,
+      "instruction": "Giữ bên trái để đi trên Phố Đinh Tiên Hoàng.",
+      "street_names": [
+       "Phố Đinh Tiên Hoàng"
+      ],
+      "length": 0.352,
+      "time": 58.238,
+      "begin_shape_index": 15,
+      "end_shape_index": 46
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải vào Phố Lê Thái Tổ.",
+      "street_names": [
+       "Phố Lê Thái Tổ"
+      ],
+      "length": 0.056,
+      "time": 13.153,
+      "begin_shape_index": 46,
+      "end_shape_index": 51
+     },
+     {
+      "type": 15,
+      "instruction": "Rẽ trái vào Phố Hàng Gai.",
+      "street_names": [
+       "Phố Hàng Gai"
+      ],
+      "length": 0.886,
+      "time": 175.166,
+      "begin_shape_index": 51,
+      "end_shape_index": 88
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải vào Đường Điện Biên Phủ.",
+      "street_names": [
+       "Đường Điện Biên Phủ"
+      ],
+      "length": 0.418,
+      "time": 74.37,
+      "begin_shape_index": 88,
+      "end_shape_index": 108
+     },
+     {
+      "type": 16,
+      "instruction": "Giữ bên trái vào Phố Trần Phú.",
+      "street_names": [
+       "Phố Trần Phú"
+      ],
+      "length": 0.724,
+      "time": 122.957,
+      "begin_shape_index": 108,
+      "end_shape_index": 146
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải vào Đường Hùng Vương.",
+      "street_names": [
+       "Đường Hùng Vương"
+      ],
+      "length": 0.231,
+      "time": 49.623,
+      "begin_shape_index": 146,
+      "end_shape_index": 154
+     },
+     {
+      "type": 15,
+      "instruction": "Rẽ trái vào Phố Lê Hồng Phong.",
+      "street_names": [
+       "Phố Lê Hồng Phong"
+      ],
+      "length": 0.314,
+      "time": 69.602,
+      "begin_shape_index": 154,
+      "end_shape_index": 170
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải vào Phố Ngọc Hà.",
+      "street_names": [
+       "Phố Ngọc Hà"
+      ],
+      "length": 0.165,
+      "time": 38.653,
+      "begin_shape_index": 170,
+      "end_shape_index": 182
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải.",
+      "length": 0.068,
+      "time": 60.271,
+      "begin_shape_index": 182,
+      "end_shape_index": 187
+     },
+     {
+      "type": 15,
+      "instruction": "Rẽ trái.",
+      "length": 0.051,
+      "time": 16.871,
+      "begin_shape_index": 187,
+      "end_shape_index": 194
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải.",
+      "length": 0.009,
+      "time": 4.583,
+      "begin_shape_index": 194,
+      "end_shape_index": 195
+     },
+     {
+      "type": 15,
+      "instruction": "Rẽ trái.",
+      "length": 0.036,
+      "time": 31.43,
+      "begin_shape_index": 195,
+      "end_shape_index": 197
+     },
+     {
+      "type": 10,
+      "instruction": "Rẽ phải.",
+      "length": 0.033,
+      "time": 25.193,
+      "begin_shape_index": 197,
+      "end_shape_index": 200
+     },
+     {
+      "type": 6,
+      "instruction": "Điểm đến của bạn nằm ở bên trái.",
+      "length": 0.0,
+      "time": 0.0,
+      "begin_shape_index": 200,
+      "end_shape_index": 200
+     }
+    ]
+   }
+  ],
+  "summary": {
+   "length": 3.563,
+   "time": 779.662
+  }
+ }
+}

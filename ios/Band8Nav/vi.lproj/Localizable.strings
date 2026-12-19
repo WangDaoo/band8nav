@@ -1,0 +1,64 @@
+/* Hướng rẽ — gửi lên vòng tay, viết hoa cho dễ đọc */
+"m.straight" = "ĐI THẲNG";
+"m.left" = "RẼ TRÁI";
+"m.right" = "RẼ PHẢI";
+"m.slightLeft" = "CHẾCH TRÁI";
+"m.slightRight" = "CHẾCH PHẢI";
+"m.sharpLeft" = "RẼ GẮT TRÁI";
+"m.sharpRight" = "RẼ GẮT PHẢI";
+"m.uturn" = "QUAY ĐẦU";
+"m.keepLeft" = "GIỮ TRÁI";
+"m.keepRight" = "GIỮ PHẢI";
+"m.merge" = "NHẬP LÀN";
+"m.roundabout" = "VÒNG XUYẾN";
+"m.finish" = "ĐẾN NƠI";
+
+"vehicle.title" = "Phương tiện";
+"vehicle.motorcycle" = "Xe máy";
+"vehicle.auto" = "Ô tô";
+"vehicle.bicycle" = "Xe đạp";
+"vehicle.pedestrian" = "Đi bộ";
+
+"error.http" = "Lỗi máy chủ tìm đường (%ld) %@";
+"error.noRoute" = "Không tìm được đường đi.";
+"error.noLocation" = "Chưa có vị trí GPS. Hãy bật định vị rồi thử lại.";
+
+"fmt.minutes" = "%ld phút";
+"fmt.hours" = "%ld giờ %ld phút";
+
+"notif.eta" = "Còn %@ · đến lúc %@";
+"notif.reroute" = "Đang tìm đường lại…";
+
+"map.pickedPoint" = "Điểm đã chọn";
+"search.placeholder" = "Tìm địa điểm";
+"hint.pick" = "Tìm địa điểm, hoặc nhấn giữ trên bản đồ để chọn điểm đến.";
+"location.denied" = "Band8 Nav cần quyền vị trí để dẫn đường.";
+"location.openSettings" = "Mở Cài đặt";
+"route.loading" = "Đang tìm đường…";
+"nav.waitingGps" = "Đang chờ GPS…";
+"nav.remaining" = "Còn %@ · %@ · đến lúc %@";
+
+"action.cancel" = "Huỷ";
+"action.start" = "Bắt đầu";
+"action.stop" = "Dừng";
+"action.done" = "Xong";
+"action.sim" = "Mô phỏng";
+"action.simStop" = "Dừng mô phỏng";
+
+"settings.title" = "Cài đặt";
+"setup.title" = "Kết nối với Mi Band 8";
+"setup.body" = "1. Mở Mi Fitness › Hồ sơ › Xiaomi Smart Band 8 › Thông báo ứng dụng: bật thông báo ứng dụng, rồi bật Band8 Nav (hoặc mục “Ứng dụng khác” nếu không thấy tên app).\n2. Trong Cài đặt iPhone › Thông báo › Band8 Nav: cho phép thông báo.\n3. Giữ app chạy nền khi đang dẫn đường (không vuốt tắt app).\nMỗi lần sắp rẽ, vòng tay sẽ rung và hiện hướng + khoảng cách.";
+"setup.test" = "Gửi thông báo thử lên vòng tay";
+"setup.testSent" = "Đã gửi. Nếu vòng tay không rung, kiểm tra lại bước 1–2.";
+"test.street" = "Phố Đinh Tiên Hoàng";
+
+"settings.thresholds" = "Báo trước khi rẽ";
+"settings.thresholdsFooter" = "Vòng tay rung khi còn cách chỗ rẽ các khoảng này. Càng nhiều mốc càng rung nhiều.";
+"settings.newStep" = "Báo ngay khi có chỉ dẫn mới";
+"settings.content" = "Nội dung thông báo";
+"settings.arrows" = "Hiện mũi tên (→ ← ↑)";
+"settings.eta" = "Hiện quãng đường còn lại và giờ đến";
+"settings.sound" = "Phát âm thanh trên điện thoại";
+
+"about.title" = "Giới thiệu";
+"about.body" = "Band8 Nav — mã nguồn mở (AGPL-3.0). Tìm đường bằng Valhalla (máy chủ công cộng của FOSSGIS), dữ liệu bản đồ © OpenStreetMap contributors. Tìm kiếm địa điểm bằng Apple Maps và Photon (komoot).";

@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "Band8 Nav";
+"NSLocationWhenInUseUsageDescription" = "Band8 Nav uses your location to find a route and to tell your Mi Band when the next turn is coming.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Band8 Nav uses your location to keep guiding you while the phone is locked.";
