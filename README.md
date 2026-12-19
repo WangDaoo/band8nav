@@ -14,7 +14,7 @@ Mã nguồn mở, miễn phí, không quảng cáo. [English below](#english)
 
 ## Vì sao cần app này?
 
-Mi Band 8 bản thường **không cài được app bên thứ ba** (khác với Band 8 Pro / Band 9 Pro chạy HyperOS/Vela).
+Mi Band 8 bản thường **không cài được app bên thứ ba** và không có màn hình dẫn đường, nên không hiện được bản đồ.
 Vì vậy Band8 Nav gửi chỉ dẫn dưới dạng **thông báo ngắn** trên điện thoại; Mi Fitness (hoặc Gadgetbridge)
 chuyển thông báo đó lên vòng tay như mọi thông báo khác. Không cần mã xác thực, không cần sửa firmware.
 
@@ -66,8 +66,13 @@ Lộ trình lấy từ máy chủ Valhalla công cộng của FOSSGIS (cần m�
 
 ## Câu hỏi thường gặp
 
-- **Band 8 Pro / Band 9 Pro có dùng được không?** Được (vẫn là thông báo). Các bản Pro còn cài được app `.rpk`,
-  ví dụ [BandNav](https://github.com/minhngoc2512/bandnav) gốc.
+- **Vòng tay có hiện bản đồ không?** Không. Band 8 chỉ hiện thông báo chữ (mũi tên, khoảng cách, tên đường)
+  ở mọi phiên bản firmware. Muốn có màn hình dẫn đường trên cổ tay:
+  **Xiaomi Smart Band 10 + điện thoại Android** thì dùng [BandNav](https://github.com/minhngoc2512/bandnav)
+  (màn hình dẫn đường cố định, có thể kèm ảnh bản đồ gần chỗ rẽ; không hỗ trợ iPhone);
+  **iPhone** thì dùng Apple Watch (Apple Maps / Google Maps).
+- **Vòng tay / đồng hồ khác có dùng được Band8 Nav không?** Về nguyên tắc, thiết bị nào nhận thông báo app qua
+  Mi Fitness (hoặc Gadgetbridge) đều nhận được, nhưng mới được thiết kế cho Band 8 thường và chưa thử trên máy khác.
 - **Vòng tay không rung?** Kiểm tra lại Mi Fitness → Thông báo ứng dụng; tắt chế độ *Không làm phiền* trên vòng tay;
   một số máy chỉ chuyển thông báo khi **khoá màn hình** điện thoại (tuỳ chọn trong Mi Fitness).
 - **Rung nhiều quá?** Bỏ bớt mốc khoảng cách hoặc tắt *Báo ngay khi có chỉ dẫn mới*.
@@ -89,7 +94,7 @@ GitHub Actions build APK và IPA cho mỗi lần push; push tag `v*` sẽ đính
 
 ## Ghi công & giấy phép
 
-- Ý tưởng từ [BandNav](https://github.com/minhngoc2512/bandnav) (minhngoc2512). Band8 Nav được viết mới hoàn toàn,
+- Ý tưởng từ [BandNav](https://github.com/minhngoc2512/bandnav) (minhngoc2512, dành cho Xiaomi Smart Band 10). Band8 Nav được viết mới hoàn toàn,
   không dùng mã của app BandNav.
 - Bảng nhận dạng mũi tên Google Maps lấy từ [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge)
   (`GoogleMapsNotificationHandler`, AGPL-3.0) — vì vậy dự án này dùng giấy phép **AGPL-3.0** (xem [LICENSE](LICENSE)).
@@ -119,6 +124,9 @@ on a new instruction and at configurable distances (500/200/50 m by default).
   background location. The IPA from CI is **unsigned** — install it with AltStore, Sideloadly or TrollStore,
   or build it yourself with Xcode (`cd ios && xcodegen generate`).
 - **Simulate** (iPhone) drives along the route so you can test the band without moving; *Send test* exists on both apps.
+
+The band shows text only (no map) on every firmware. For a real on-wrist navigation screen, see
+[BandNav](https://github.com/minhngoc2512/bandnav) (Xiaomi Smart Band 10 + Android) or use an Apple Watch on iPhone.
 
 Inspired by [BandNav](https://github.com/minhngoc2512/bandnav) (written from scratch, no code reused).
 Icon table from [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge), hence **AGPL-3.0**.
