@@ -2,6 +2,16 @@ import CoreLocation
 import XCTest
 @testable import Band8Nav
 
+final class ProbeTests: XCTestCase {
+    func testEverySampleHasAName() {
+        XCTAssertEqual(ProbeSample.all.count, 8)
+        for sample in ProbeSample.all {
+            XCTAssertNotEqual(L("probe.\(sample.id)"), "probe.\(sample.id)")
+            XCTAssertFalse(sample.body.isEmpty)
+        }
+    }
+}
+
 final class RoutingTests: XCTestCase {
     private func fixture() throws -> Route {
         let url = try XCTUnwrap(Bundle(for: Self.self).url(forResource: "valhalla_hanoi", withExtension: "json"))

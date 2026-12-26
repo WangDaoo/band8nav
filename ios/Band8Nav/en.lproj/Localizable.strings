@@ -52,6 +52,18 @@
 "setup.testSent" = "Sent. If the band does not vibrate, check steps 1–2.";
 "test.street" = "Main Street";
 
+"probe.title" = "Band character test";
+"probe.body" = "Send one sample at a time and take a photo of the band. The title T1–T8 tells which sample it is. Characters missing from the font show up as boxes or not at all.";
+"probe.send" = "Send %@";
+"probe.glyphs" = "Characters in the font";
+"probe.widths" = "Character widths";
+"probe.columns" = "Cells per line";
+"probe.lines" = "Visible lines";
+"probe.blocks" = "Block arrow";
+"probe.braille" = "Braille arrow";
+"probe.map" = "Braille route";
+"probe.ascii" = "Arrow using only # and .";
+
 "settings.thresholds" = "Alert before a turn";
 "settings.thresholdsFooter" = "The band vibrates at each of these distances before a turn. More distances means more vibrations.";
 "settings.newStep" = "Alert as soon as a new instruction starts";

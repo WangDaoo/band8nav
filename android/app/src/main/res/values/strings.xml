@@ -35,6 +35,20 @@
     <string name="test_street_2">Vòng xuyến Ngã Tư Sở</string>
     <string name="usage">Mở Google Maps, chọn nơi đến và bấm <b>Bắt đầu</b>. Thông báo chỉ đường của Maps phải hiện ở thanh thông báo.</string>
 
+    <string name="probe_title">Thử ký tự trên vòng tay</string>
+    <string name="probe_body">Gửi từng mẫu rồi chụp màn hình vòng tay. Tiêu đề T1–T8 cho biết đang xem mẫu nào. Ký tự nào thiếu trong font sẽ hiện thành ô vuông hoặc mất hẳn.</string>
+    <string name="probe_send">Gửi %1$s · %2$s</string>
+    <string-array name="probe_names">
+        <item>Ký tự có trong font</item>
+        <item>Độ rộng ký tự</item>
+        <item>Số ô mỗi dòng</item>
+        <item>Số dòng hiện được</item>
+        <item>Mũi tên khối</item>
+        <item>Mũi tên chấm nổi</item>
+        <item>Đường đi chấm nổi</item>
+        <item>Mũi tên chỉ dùng # và .</item>
+    </string-array>
+
     <string name="sec_debug">Chỉ dẫn đọc được gần nhất</string>
     <string name="last_seen_none">Chưa có. Hãy bắt đầu chỉ đường trong Google Maps.</string>
     <string name="unknown_icon">Mũi tên chưa nhận ra (gửi kèm khi báo lỗi):\n%1$s</string>

@@ -59,6 +59,8 @@ class MainActivity : Activity() {
         bindSwitch(R.id.sw_arrows, prefs.showArrows) { prefs.showArrows = it }
         bindSwitch(R.id.sw_eta, prefs.showEta) { prefs.showEta = it }
 
+        addProbeButtons()
+
         val box = findViewById<LinearLayout>(R.id.thresholds)
         val selected = prefs.thresholds.toSet()
         for (t in Prefs.THRESHOLD_CHOICES) {
@@ -149,6 +151,21 @@ class MainActivity : Activity() {
             handler.postDelayed({ notifier.post(info, prefs) }, i * 5000L)
         }
         Toast.makeText(this, R.string.test_sent, Toast.LENGTH_LONG).show()
+    }
+
+    /** One button per character sample; the notification title (T1, T2…) identifies it in a photo. */
+    private fun addProbeButtons() {
+        val notifier = BandNotifier(this)
+        val names = resources.getStringArray(R.array.probe_names)
+        val box = findViewById<LinearLayout>(R.id.probes)
+        PROBE_SAMPLES.forEachIndexed { i, sample ->
+            val code = "T${i + 1}"
+            box.addView(Button(this).apply {
+                text = getString(R.string.probe_send, code, names[i])
+                isAllCaps = false
+                setOnClickListener { notifier.post(code, sample.body) }
+            })
+        }
     }
 
     companion object {

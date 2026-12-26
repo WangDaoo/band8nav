@@ -34,6 +34,20 @@
     <string name="test_street_2">Market Square roundabout</string>
     <string name="usage">Open Google Maps, pick a destination and tap <b>Start</b>. The Maps navigation notification must be in the status bar.</string>
 
+    <string name="probe_title">Band character test</string>
+    <string name="probe_body">Send one sample at a time and take a photo of the band. The title T1–T8 tells which sample it is. Characters missing from the font show up as boxes or not at all.</string>
+    <string name="probe_send">Send %1$s · %2$s</string>
+    <string-array name="probe_names">
+        <item>Characters in the font</item>
+        <item>Character widths</item>
+        <item>Cells per line</item>
+        <item>Visible lines</item>
+        <item>Block arrow</item>
+        <item>Braille arrow</item>
+        <item>Braille route</item>
+        <item>Arrow using only # and .</item>
+    </string-array>
+
     <string name="sec_debug">Last direction read</string>
     <string name="last_seen_none">None yet. Start navigating in Google Maps.</string>
     <string name="unknown_icon">Unrecognised arrow (include it in bug reports):\n%1$s</string>

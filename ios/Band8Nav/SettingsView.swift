@@ -39,6 +39,7 @@ struct SettingsView: View {
                     if testSent {
                         Text(L("setup.testSent")).font(.footnote).foregroundStyle(.secondary)
                     }
+                    NavigationLink(L("probe.title")) { ProbeView() }
                 } header: {
                     Text(L("setup.title"))
                 }

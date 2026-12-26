@@ -75,6 +75,12 @@
             android:layout_height="wrap_content" android:text="@string/test" />
         <TextView style="@style/Body" android:text="@string/usage" />
 
+        <!-- Character test -->
+        <TextView style="@style/Section" android:text="@string/probe_title" />
+        <TextView style="@style/Body" android:text="@string/probe_body" />
+        <LinearLayout android:id="@+id/probes" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" />
+
         <!-- Debug -->
         <TextView style="@style/Section" android:text="@string/sec_debug" />
         <TextView android:id="@+id/last_seen" style="@style/Body" android:textIsSelectable="true" />

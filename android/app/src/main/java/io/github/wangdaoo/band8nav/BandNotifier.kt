@@ -54,10 +54,10 @@ class BandNotifier(private val context: Context) {
         }
     }
 
-    fun post(info: NavInfo, prefs: Prefs) {
+    fun post(info: NavInfo, prefs: Prefs) = post(title(info, prefs), body(info, prefs))
+
+    fun post(title: String, body: String) {
         ensureChannel()
-        val title = title(info, prefs)
-        val body = body(info, prefs)
         val open = PendingIntent.getActivity(
             context, 0,
             Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),

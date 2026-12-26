@@ -52,6 +52,18 @@
 "setup.testSent" = "Đã gửi. Nếu vòng tay không rung, kiểm tra lại bước 1–2.";
 "test.street" = "Phố Đinh Tiên Hoàng";
 
+"probe.title" = "Thử ký tự trên vòng tay";
+"probe.body" = "Gửi từng mẫu rồi chụp màn hình vòng tay. Tiêu đề T1–T8 cho biết đang xem mẫu nào. Ký tự nào thiếu trong font sẽ hiện thành ô vuông hoặc mất hẳn.";
+"probe.send" = "Gửi %@";
+"probe.glyphs" = "Ký tự có trong font";
+"probe.widths" = "Độ rộng ký tự";
+"probe.columns" = "Số ô mỗi dòng";
+"probe.lines" = "Số dòng hiện được";
+"probe.blocks" = "Mũi tên khối";
+"probe.braille" = "Mũi tên chấm nổi";
+"probe.map" = "Đường đi chấm nổi";
+"probe.ascii" = "Mũi tên chỉ dùng # và .";
+
 "settings.thresholds" = "Báo trước khi rẽ";
 "settings.thresholdsFooter" = "Vòng tay rung khi còn cách chỗ rẽ các khoảng này. Càng nhiều mốc càng rung nhiều.";
 "settings.newStep" = "Báo ngay khi có chỉ dẫn mới";
